@@ -37,5 +37,5 @@ export class UpdateUserDto {
         description: 'Описание'
     })
     @IsString()
-    descr: string
+    description: string
 }

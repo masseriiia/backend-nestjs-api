@@ -16,5 +16,5 @@ export class CreateRegisterDto {
     age: number
 
     @IsString()
-    descr: string
+    description: string
 }

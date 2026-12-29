@@ -21,5 +21,5 @@ export class User {
         type: "varchar",
         length: 1000
     })
-    descr: string
+    description: string
 }
